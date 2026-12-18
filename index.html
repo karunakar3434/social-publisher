@@ -16,8 +16,9 @@
 <p class="sub">A personal tool for one creator's own channels.</p>
 
 <p>Social Publisher is a small program that runs on its owner's own computer. It uploads and schedules
-the owner's own gaming videos to the owner's own YouTube channel and Instagram account, using the official
-YouTube Data API and Instagram API.</p>
+the owner's own gaming videos to the owner's own YouTube channel and Instagram account, and sends them as
+drafts to the owner's own TikTok account, using the official YouTube Data API, Instagram API and TikTok
+Content Posting API.</p>
 
 <p>It is not a public service. Nobody else can sign up for it or use it, and it does not access anyone
 else's account.</p>
@@ -29,8 +30,21 @@ else's account.</p>
   <li>Reads the status of videos it uploaded, to confirm they were scheduled correctly.</li>
 </ul>
 
+<h2>What it does with Instagram</h2>
+<ul>
+  <li>Publishes Reels from the owner's computer to the owner's account at the time the owner chose.</li>
+  <li>Stages each video for a few minutes in the owner's own Dropbox, so Instagram can fetch it, then deletes it.</li>
+</ul>
+
+<h2>What it does with TikTok</h2>
+<ul>
+  <li>Sends a video from the owner's computer to the owner's TikTok inbox as a draft.</li>
+  <li>Reads the owner's TikTok display name, to show which account is signed in.</li>
+  <li>Never posts. The owner adds the caption and posts each video in the TikTok app.</li>
+</ul>
+
 <footer>
-  <a href="privacy.html">Privacy policy</a>
+  <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a>
 </footer>
 </body>
 </html>
